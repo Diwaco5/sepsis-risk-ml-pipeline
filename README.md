@@ -1,6 +1,6 @@
 # ICU Sepsis Early-Warning & Clinical Risk Pipeline
 
-[![Sepsis ML Pipeline CI](https://github.com)](https://github.com)
+[![Sepsis ML Pipeline CI](https://github.comDiwaco5/sepsis-risk-ml-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.comDiwaco5/sepsis-risk-ml-pipeline/actions/workflows/ci.yml)
 
 An end-to-end healthcare Machine Learning pipeline built with **Scikit-Learn (`HistGradientBoostingClassifier`)**, **FastAPI**, and **Pytest**. Designed to handle messy Electronic Health Record (EHR) vital signs, missing laboratory values, and severe class imbalance (~7% sepsis prevalence).
 
